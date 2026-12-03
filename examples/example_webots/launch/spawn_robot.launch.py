@@ -13,7 +13,6 @@ from webots_ros2_driver.webots_controller import WebotsController
 from webots_ros2_driver.wait_for_controller_connection import WaitForControllerConnection
 
 
-
 def generate_launch_description():
     webots_turtlebot_package_dir = get_package_share_directory('webots_ros2_turtlebot')
     package_dir = get_package_share_directory('example_webots')
@@ -112,6 +111,3 @@ def generate_launch_description():
             )
         ),
     ])
-
-
-
